@@ -1,5 +1,5 @@
 <a href="https://www.rohdev.es/">
-  <img src="./assets/banner.png" alt="Ruben Onsurbe Heredia · Desarrollador Web y Técnico de Sistemas · Elche, España · rohdev.es" width="100%">
+  <img src="https://www.rohdev.es/brand/linkedin-banner.png" alt="Ruben Onsurbe Heredia · Desarrollador Web y Técnico de Sistemas · Elche, España · rohdev.es" width="100%">
 </a>
 
 <p align="center">
